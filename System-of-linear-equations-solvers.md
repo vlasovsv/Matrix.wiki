@@ -1,0 +1,42 @@
+This library supports several solvers to solve systems of linear equations:
+* Solver based on LUP decomposition
+* Cholesky solver
+
+# Solver based on LUP decomposition
+Let's assume that you have this system of linear equations:
+
+x<sub>1</sub> + x<sub>2</sub> + x<sub>3</sub> = 1
+
+4x<sub>1</sub> + 3x<sub>2</sub> - x<sub>3</sub> = 6
+
+3x<sub>1</sub> + 5x<sub>2</sub> + 3x<sub>3</sub> = 4
+
+This SLE can be represented by a coefficient matrix A and vector b. In such a manner we can rewrite our SLE in matrix form as Ax=b.
+
+```csharp
+var a = new Matrix(3, 3, new double[,] { {1, 1, 1 }, { 4, 3, -1 }, { 3, 5, 3 } });
+
+A = 3 x 3
+1  1  1 
+4  3  -1
+3  5  3
+
+var b = new Vector(3, new double[] { 1, 6, 4 });
+Items: 3
+[ 1 6 4 ]
+```
+
+In order to solve this SLE perform next actions:
+```csharp
+
+// Creates a new solver
+var solver = new LupSolver();
+
+// Calls solve method
+var x = solver.Solve(a, b);
+
+As a result you will get a vector x - roots of current SLE.
+
+Items: 3
+[ 1 0,5 -0,5 ]
+```

@@ -1,0 +1,13 @@
+# NMatrix documentation wiki
+NMatrix is a general purpose matrix library that you can use to perform basic matrix operations like:
+* Addition
+* Subtraction
+* Multiplication
+* Getting a determinant
+* Transposing
+* Inversion
+* Getting a minor matrix
+* Getting an adjoint matrix
+* LU decomposition
+* LUP decomposition
+* Solving a system of linear equations

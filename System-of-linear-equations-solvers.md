@@ -11,7 +11,7 @@ x<sub>1</sub> + x<sub>2</sub> + x<sub>3</sub> = 1
 
 3x<sub>1</sub> + 5x<sub>2</sub> + 3x<sub>3</sub> = 4
 
-This SLE can be represented by a coefficient matrix A and vector b. In such a manner we can rewrite our SLE in matrix form as Ax=b.
+This SLE can be represented by a coefficient matrix A and a vector b. In such a manner we can rewrite our SLE in matrix form as Ax=b.
 
 ```csharp
 var a = new Matrix(3, 3, new double[,] { {1, 1, 1 }, { 4, 3, -1 }, { 3, 5, 3 } });
@@ -26,7 +26,7 @@ Items: 3
 [ 1 6 4 ]
 ```
 
-In order to solve this SLE perform next actions:
+In order to solve this SLE you need to perform next actions:
 ```csharp
 
 // Creates a new solver

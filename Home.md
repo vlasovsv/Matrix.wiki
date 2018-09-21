@@ -10,4 +10,5 @@ NMatrix is a general purpose matrix library that you can use to perform basic ma
 * Getting an adjoint matrix
 * LU decomposition
 * LUP decomposition
+* Cholesky decomposition
 * Solving a system of linear equations

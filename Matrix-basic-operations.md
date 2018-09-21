@@ -1,5 +1,4 @@
-# NMatrix basic operations
-##  Matrix initialization
+# Matrix initialization
 In order to initialize a new matrix you have to perfom the next code:
 
 ```csharp

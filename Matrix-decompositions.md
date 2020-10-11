@@ -18,7 +18,7 @@ X = 2 x 2
 6  3
 
 var luDecomposition = new LUDecomposition();
-luDecomposition.CalculateLUMatrices(matrix, out Matrix l, out Matrix u);
+var (l, u) = luDecomposition.Decompose(matrix);
 
 L = 2 x 2
 1    0
@@ -53,7 +53,7 @@ X = 4 x 4
 6  7  9  8
 
 var lupDecomposition = new LupDecomposition();
-lupDecomposition.CalculateLUPMatrices(matrix, out Matrix c, out Matrix p);
+var (c, p) = lupDecomposition.Decompose(matrix);
 
 C = 4 x 4
 8     7                   9                   5                 
@@ -86,7 +86,7 @@ X = 3 x 3
 45   -15  38 
 
 var choleskyDecomposition = new CholeskyDecomposition();
-choleskyDecomposition.CalculateLLtMatrices(matrix, out Matrix l, out Matrix lt);
+var (l, lt) = choleskyDecomposition.Decompose(matrix);
 
 L = 3 x 3
 9   0  0
